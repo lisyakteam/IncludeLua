@@ -1,0 +1,4 @@
+name: IncludeLua
+version: '1.0'
+main: me.junioraww.includeLua.Main
+api-version: '1.21'
